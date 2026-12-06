@@ -1,0 +1,202 @@
+phi = m/n = 1.200000, eta = 0.3
+
+=== setting squared-gauss (loss=squared, design=gauss) ===
+  rep 0: 2.30s
+    tau_hat[1,1]   = -0.36000
+    rho_hat[1,1]   =  1.00000
+    sigma2_hat(1)  =  5.5759   coverage(1) = 0.943
+    t=10: cov=0.945  sig2=2.1202  emp_mse/sig2=1.0188  mean_bias=-0.0939
+    t=30: cov=0.952  sig2=2.4175  emp_mse/sig2=0.9932  mean_bias=-0.0962
+    t=50: cov=0.947  sig2=2.7606  emp_mse/sig2=0.9987  mean_bias=-0.1059
+  rep 1: 2.23s
+    tau_hat[1,1]   = -0.36000
+    rho_hat[1,1]   =  1.00000
+    sigma2_hat(1)  =  5.9305   coverage(1) = 0.944
+    t=10: cov=0.955  sig2=2.3002  emp_mse/sig2=0.9750  mean_bias=-0.0351
+    t=30: cov=0.950  sig2=2.4511  emp_mse/sig2=0.9705  mean_bias=-0.0094
+    t=50: cov=0.943  sig2=2.7370  emp_mse/sig2=0.9734  mean_bias=-0.0036
+  rep 2: 2.21s
+    tau_hat[1,1]   = -0.36000
+    rho_hat[1,1]   =  1.00000
+    sigma2_hat(1)  =  5.6891   coverage(1) = 0.938
+    t=10: cov=0.961  sig2=2.3383  emp_mse/sig2=1.0031  mean_bias=-0.1464
+    t=30: cov=0.952  sig2=2.5125  emp_mse/sig2=1.0293  mean_bias=-0.1047
+    t=50: cov=0.947  sig2=2.7830  emp_mse/sig2=1.0524  mean_bias=-0.0901
+    V3 max rel err tau_hat vs pop closed form (t=50): 0.0000
+    [PASS] V1 tau_hat[1,1] ~ -phi*eta = -0.25
+    [PASS] V1 rho_hat[1,1] = 1
+    [PASS] V1 sigma2_hat(1) ~ 7/phi = 5.833
+    [PASS] V3 tau_hat matches pop recursion (<15%)
+    [PASS] V4 t=10 emp_mse/sig2 ~ 1
+    [FAIL] V4 t=10 |mean_bias| small
+    [PASS] V4 t=30 emp_mse/sig2 ~ 1
+    [FAIL] V4 t=30 |mean_bias| small
+    [PASS] V4 t=50 emp_mse/sig2 ~ 1
+    [FAIL] V4 t=50 |mean_bias| small
+
+=== setting squared-t10 (loss=squared, design=t10) ===
+  rep 0: 2.30s
+    tau_hat[1,1]   = -0.36000
+    rho_hat[1,1]   =  1.00000
+    sigma2_hat(1)  =  6.0429   coverage(1) = 0.949
+    t=10: cov=0.955  sig2=2.2091  emp_mse/sig2=0.9696  mean_bias=+0.0930
+    t=30: cov=0.962  sig2=2.4474  emp_mse/sig2=0.9005  mean_bias=+0.0945
+    t=50: cov=0.965  sig2=2.7730  emp_mse/sig2=0.8847  mean_bias=+0.1044
+  rep 1: 2.19s
+    tau_hat[1,1]   = -0.36000
+    rho_hat[1,1]   =  1.00000
+    sigma2_hat(1)  =  5.5550   coverage(1) = 0.947
+    t=10: cov=0.953  sig2=2.3567  emp_mse/sig2=0.9750  mean_bias=+0.0152
+    t=30: cov=0.969  sig2=2.7430  emp_mse/sig2=0.8840  mean_bias=+0.0769
+    t=50: cov=0.969  sig2=3.1509  emp_mse/sig2=0.8550  mean_bias=+0.1043
+  rep 2: 2.37s
+    tau_hat[1,1]   = -0.36000
+    rho_hat[1,1]   =  1.00000
+    sigma2_hat(1)  =  5.6082   coverage(1) = 0.951
+    t=10: cov=0.971  sig2=2.3587  emp_mse/sig2=0.8519  mean_bias=-0.0012
+    t=30: cov=0.962  sig2=2.5580  emp_mse/sig2=0.9002  mean_bias=+0.0157
+    t=50: cov=0.958  sig2=2.8785  emp_mse/sig2=0.9153  mean_bias=+0.0178
+    V3 max rel err tau_hat vs pop closed form (t=50): 0.0000
+    [PASS] V1 tau_hat[1,1] ~ -phi*eta = -0.25
+    [PASS] V1 rho_hat[1,1] = 1
+    [PASS] V1 sigma2_hat(1) ~ 7/phi = 5.833
+    [PASS] V3 tau_hat matches pop recursion (<15%)
+    [FAIL] V4 t=10 emp_mse/sig2 ~ 1
+    [PASS] V4 t=10 |mean_bias| small
+    [PASS] V4 t=30 emp_mse/sig2 ~ 1
+    [PASS] V4 t=30 |mean_bias| small
+    [PASS] V4 t=50 emp_mse/sig2 ~ 1
+    [PASS] V4 t=50 |mean_bias| small
+
+=== setting squared-bern (loss=squared, design=bern) ===
+  rep 0: 2.28s
+    tau_hat[1,1]   = -0.36000
+    rho_hat[1,1]   =  1.00000
+    sigma2_hat(1)  =  5.9101   coverage(1) = 0.942
+    t=10: cov=0.928  sig2=2.0181  emp_mse/sig2=1.2098  mean_bias=-0.1209
+    t=30: cov=0.930  sig2=2.1911  emp_mse/sig2=1.2090  mean_bias=-0.1490
+    t=50: cov=0.932  sig2=2.4643  emp_mse/sig2=1.1962  mean_bias=-0.1533
+  rep 1: 2.29s
+    tau_hat[1,1]   = -0.36000
+    rho_hat[1,1]   =  1.00000
+    sigma2_hat(1)  =  5.7389   coverage(1) = 0.951
+    t=10: cov=0.959  sig2=2.2907  emp_mse/sig2=0.9851  mean_bias=+0.0140
+    t=30: cov=0.947  sig2=2.4164  emp_mse/sig2=1.0343  mean_bias=+0.0636
+    t=50: cov=0.939  sig2=2.6786  emp_mse/sig2=1.0548  mean_bias=+0.0831
+  rep 2: 2.24s
+    tau_hat[1,1]   = -0.36000
+    rho_hat[1,1]   =  1.00000
+    sigma2_hat(1)  =  5.7726   coverage(1) = 0.946
+    t=10: cov=0.940  sig2=2.1058  emp_mse/sig2=1.1459  mean_bias=-0.0336
+    t=30: cov=0.935  sig2=2.1802  emp_mse/sig2=1.1684  mean_bias=-0.0403
+    t=50: cov=0.935  sig2=2.4150  emp_mse/sig2=1.1574  mean_bias=-0.0478
+    V3 max rel err tau_hat vs pop closed form (t=50): 0.0000
+    [PASS] V1 tau_hat[1,1] ~ -phi*eta = -0.25
+    [PASS] V1 rho_hat[1,1] = 1
+    [PASS] V1 sigma2_hat(1) ~ 7/phi = 5.833
+    [PASS] V3 tau_hat matches pop recursion (<15%)
+    [FAIL] V4 t=10 emp_mse/sig2 ~ 1
+    [PASS] V4 t=10 |mean_bias| small
+    [FAIL] V4 t=30 emp_mse/sig2 ~ 1
+    [PASS] V4 t=30 |mean_bias| small
+    [FAIL] V4 t=50 emp_mse/sig2 ~ 1
+    [PASS] V4 t=50 |mean_bias| small
+
+=== setting phuber-gauss (loss=pseudohuber, design=gauss) ===
+  rep 0: 2.24s
+    tau_hat[1,1]   = -0.08702
+    rho_hat[1,1]   =  1.00000
+    sigma2_hat(1)  =  9.6520   coverage(1) = 0.953
+    t=10: cov=0.954  sig2=4.3266  emp_mse/sig2=1.0353  mean_bias=+0.0267
+    t=30: cov=0.951  sig2=4.8763  emp_mse/sig2=1.0116  mean_bias=+0.0066
+    t=50: cov=0.945  sig2=5.9913  emp_mse/sig2=1.0092  mean_bias=+0.0035
+  rep 1: 2.35s
+    tau_hat[1,1]   = -0.08716
+    rho_hat[1,1]   =  1.00000
+    sigma2_hat(1)  =  9.5761   coverage(1) = 0.949
+    t=10: cov=0.955  sig2=4.3701  emp_mse/sig2=0.9502  mean_bias=-0.0264
+    t=30: cov=0.951  sig2=4.9264  emp_mse/sig2=0.9885  mean_bias=+0.0456
+    t=50: cov=0.949  sig2=5.8611  emp_mse/sig2=1.0252  mean_bias=+0.0773
+  rep 2: 2.23s
+    tau_hat[1,1]   = -0.08847
+    rho_hat[1,1]   =  1.00000
+    sigma2_hat(1)  =  9.2977   coverage(1) = 0.949
+    t=10: cov=0.933  sig2=4.2494  emp_mse/sig2=1.1518  mean_bias=+0.0249
+    t=30: cov=0.944  sig2=4.8584  emp_mse/sig2=1.0957  mean_bias=+0.0144
+    t=50: cov=0.948  sig2=5.8815  emp_mse/sig2=1.0965  mean_bias=+0.0315
+    V2 reference: tau1=-0.08995  sigma2_1=8.9300
+    [PASS] V2 tau_hat[1,1] ~ -0.0900
+    [PASS] V2 sigma2_hat(1) ~ 8.930
+    [FAIL] V4 t=10 emp_mse/sig2 ~ 1
+    [PASS] V4 t=10 |mean_bias| small
+    [PASS] V4 t=30 emp_mse/sig2 ~ 1
+    [PASS] V4 t=30 |mean_bias| small
+    [PASS] V4 t=50 emp_mse/sig2 ~ 1
+    [PASS] V4 t=50 |mean_bias| small
+
+=== setting phuber-t10 (loss=pseudohuber, design=t10) ===
+  rep 0: 2.17s
+    tau_hat[1,1]   = -0.09372
+    rho_hat[1,1]   =  1.00000
+    sigma2_hat(1)  =  8.1051   coverage(1) = 0.943
+    t=10: cov=0.950  sig2=4.6037  emp_mse/sig2=0.9988  mean_bias=+0.0060
+    t=30: cov=0.954  sig2=5.2757  emp_mse/sig2=1.0079  mean_bias=+0.0211
+    t=50: cov=0.953  sig2=6.5250  emp_mse/sig2=0.9752  mean_bias=+0.0249
+  rep 1: 2.23s
+    tau_hat[1,1]   = -0.08525
+    rho_hat[1,1]   =  1.00000
+    sigma2_hat(1)  =  10.1495   coverage(1) = 0.934
+    t=10: cov=0.941  sig2=4.4315  emp_mse/sig2=1.1096  mean_bias=-0.0133
+    t=30: cov=0.949  sig2=5.4876  emp_mse/sig2=1.0190  mean_bias=+0.0209
+    t=50: cov=0.957  sig2=6.9605  emp_mse/sig2=0.9841  mean_bias=+0.0303
+  rep 2: 1.06s
+    tau_hat[1,1]   = -0.09269
+    rho_hat[1,1]   =  1.00000
+    sigma2_hat(1)  =  8.3277   coverage(1) = 0.958
+    t=10: cov=0.949  sig2=4.6092  emp_mse/sig2=1.0064  mean_bias=+0.0140
+    t=30: cov=0.960  sig2=5.4344  emp_mse/sig2=0.9598  mean_bias=-0.0391
+    t=50: cov=0.960  sig2=6.6990  emp_mse/sig2=0.9508  mean_bias=-0.0570
+    V2 reference: tau1=-0.08995  sigma2_1=8.9300
+    [PASS] V2 tau_hat[1,1] ~ -0.0900
+    [PASS] V2 sigma2_hat(1) ~ 8.930
+    [PASS] V4 t=10 emp_mse/sig2 ~ 1
+    [PASS] V4 t=10 |mean_bias| small
+    [PASS] V4 t=30 emp_mse/sig2 ~ 1
+    [PASS] V4 t=30 |mean_bias| small
+    [PASS] V4 t=50 emp_mse/sig2 ~ 1
+    [PASS] V4 t=50 |mean_bias| small
+
+=== setting phuber-bern (loss=pseudohuber, design=bern) ===
+  rep 0: 0.93s
+    tau_hat[1,1]   = -0.08968
+    rho_hat[1,1]   =  1.00000
+    sigma2_hat(1)  =  8.9862   coverage(1) = 0.938
+    t=10: cov=0.950  sig2=4.8647  emp_mse/sig2=0.9588  mean_bias=-0.0428
+    t=30: cov=0.951  sig2=5.7425  emp_mse/sig2=0.9514  mean_bias=-0.0404
+    t=50: cov=0.951  sig2=7.0962  emp_mse/sig2=0.9365  mean_bias=-0.0422
+  rep 1: 0.94s
+    tau_hat[1,1]   = -0.08240
+    rho_hat[1,1]   =  1.00000
+    sigma2_hat(1)  =  11.0030   coverage(1) = 0.954
+    t=10: cov=0.976  sig2=6.0921  emp_mse/sig2=0.8501  mean_bias=+0.0536
+    t=30: cov=0.969  sig2=6.7367  emp_mse/sig2=0.9065  mean_bias=+0.1047
+    t=50: cov=0.967  sig2=8.1991  emp_mse/sig2=0.9281  mean_bias=+0.1090
+  rep 2: 0.94s
+    tau_hat[1,1]   = -0.09371
+    rho_hat[1,1]   =  1.00000
+    sigma2_hat(1)  =  8.0800   coverage(1) = 0.940
+    t=10: cov=0.945  sig2=4.4930  emp_mse/sig2=1.0325  mean_bias=-0.0151
+    t=30: cov=0.930  sig2=4.7443  emp_mse/sig2=1.1825  mean_bias=-0.0003
+    t=50: cov=0.925  sig2=5.6991  emp_mse/sig2=1.2023  mean_bias=-0.0170
+    V2 reference: tau1=-0.08995  sigma2_1=8.9300
+    [PASS] V2 tau_hat[1,1] ~ -0.0900
+    [FAIL] V2 sigma2_hat(1) ~ 8.930
+    [PASS] V4 t=10 emp_mse/sig2 ~ 1
+    [PASS] V4 t=10 |mean_bias| small
+    [FAIL] V4 t=30 emp_mse/sig2 ~ 1
+    [PASS] V4 t=30 |mean_bias| small
+    [FAIL] V4 t=50 emp_mse/sig2 ~ 1
+    [PASS] V4 t=50 |mean_bias| small
+
+VALIDATION: SOME CHECKS FAILED
+exit=1

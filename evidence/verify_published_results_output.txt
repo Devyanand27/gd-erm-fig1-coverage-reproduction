@@ -1,0 +1,38 @@
+[PASS] C1 results.npz == concat(task_*.npz) 
+[PASS] C2 summary.json reproduces from results.npz (max abs diff 0.0e+00, 30 rows)
+[PASS] C3 shapes (B, T) = (1000, 50) 
+
+setting        | median cov t=10..50 (step 10)   | median range t=1..50 | mean cov | mean emp/sig2 t=10,30,50 | QQ sd
+squared-gauss  | 0.949 0.949 0.950 0.950 0.949 | [0.949, 0.951]       | 0.9491   | 1.005 1.008 1.008          | 1.041
+[PASS] C4 squared-gauss: medians at t=10..50 in [0.93,0.97] 
+[PASS] C5 squared-gauss: mean emp/sig2 in [0.95,1.05] and QQ sd in [0.9,1.1] 
+squared-t10    | 0.950 0.950 0.950 0.950 0.950 | [0.950, 0.950]       | 0.9494   | 1.002 1.005 1.006          | 1.010
+[PASS] C4 squared-t10: medians at t=10..50 in [0.93,0.97] 
+[PASS] C5 squared-t10: mean emp/sig2 in [0.95,1.05] and QQ sd in [0.9,1.1] 
+squared-bern   | 0.951 0.951 0.951 0.951 0.950 | [0.950, 0.951]       | 0.9503   | 0.998 0.996 0.998          | 0.993
+[PASS] C4 squared-bern: medians at t=10..50 in [0.93,0.97] 
+[PASS] C5 squared-bern: mean emp/sig2 in [0.95,1.05] and QQ sd in [0.9,1.1] 
+phuber-gauss   | 0.950 0.950 0.950 0.950 0.950 | [0.950, 0.950]       | 0.9496   | 1.000 1.003 1.005          | 0.986
+[PASS] C4 phuber-gauss: medians at t=10..50 in [0.93,0.97] 
+[PASS] C5 phuber-gauss: mean emp/sig2 in [0.95,1.05] and QQ sd in [0.9,1.1] 
+phuber-t10     | 0.950 0.950 0.950 0.950 0.950 | [0.949, 0.950]       | 0.9495   | 1.003 1.003 1.004          | 1.022
+[PASS] C4 phuber-t10: medians at t=10..50 in [0.93,0.97] 
+[PASS] C5 phuber-t10: mean emp/sig2 in [0.95,1.05] and QQ sd in [0.9,1.1] 
+phuber-bern    | 0.950 0.950 0.950 0.951 0.950 | [0.950, 0.951]       | 0.9498   | 1.002 1.001 1.001          | 0.994
+[PASS] C4 phuber-bern: medians at t=10..50 in [0.93,0.97] 
+[PASS] C5 phuber-bern: mean emp/sig2 in [0.95,1.05] and QQ sd in [0.9,1.1] 
+    rerun squared-gauss rep 850: match
+    rerun squared-t10 rep 636: match
+    rerun squared-bern rep 511: match
+    rerun phuber-gauss rep 269: match
+    rerun phuber-t10 rep 307: match
+    rerun phuber-bern rep 40: match
+    rerun squared-gauss rep 75: match
+    rerun squared-t10 rep 16: match
+    rerun squared-bern rep 175: match
+    rerun phuber-gauss rep 813: match
+    rerun phuber-t10 rep 649: match
+    rerun phuber-bern rep 912: match
+[PASS] C6 exact-seed reruns match stored arrays (12/12)
+
+ALL CHECKS PASS
