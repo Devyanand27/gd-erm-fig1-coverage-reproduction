@@ -19,6 +19,7 @@ Both repositories contain the same files.
 | `results/summary.json` | Medians, quartiles, min and max at t = 10..50, QQ correlations | Original; verified by recomputation |
 | `results/coverage_box_squared.png`, `results/coverage_box_phuber.png`, `results/qq_t50.png` | Original plots | Original |
 | `results/fig1_middle_style.png` | Coverage box plots in the paper's layout | Added in the audit, drawn from the stored data |
+| `evidence/ML_INTERN_PROVENANCE.md` | Conversation claims vs. repository evidence | Added |
 | `evidence/AUDIT.md` | Audit log: what was checked, how, and the outcome | Added |
 | `evidence/verify_published_results_output.txt` | Output of `verify_published_results.py --reruns 12` (all pass) | Added |
 | `evidence/validate_reps3_output.txt` | Output of `gd_inference_repro.py validate --reps 3` (exit 1, single-rep checks) | Added |
@@ -27,5 +28,6 @@ Both repositories contain the same files.
 
 - HF Job log https://huggingface.co/jobs/Devya27/6b112c87219d723235d63870 requires login. The available token
   lacks `job.read`, so the log was not inspected or copied.
-- The ML Intern conversation (https://huggingface.co/chat/conversation/6b111a8ef8f71b9c9de6a22d) is private, so it was not inspected.
+- The raw ML Intern conversation is not copied here. It is public at https://huggingface.co/chat/r/a7W_0gW?leafId=8aad52c2-6e25-49c9-ad7d-7c33fef0cfc8
+  and is summarised and cross-checked in `evidence/ML_INTERN_PROVENANCE.md`.
 - The paper PDF is not redistributed; use https://arxiv.org/abs/2412.09498v3.

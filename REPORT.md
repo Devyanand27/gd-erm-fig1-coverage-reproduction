@@ -37,7 +37,9 @@ Figure 1 (middle). Because the paper gives only plots, the comparison is qualita
   and closed-form checks for squared loss. Script: `verify_published_results.py`; output: `evidence/`.
 - **Not rerun:** the full 6000-repetition study. Each spot-checked repetition is reproduced exactly.
 - **Not inspected:** HF Job log https://huggingface.co/jobs/Devya27/6b112c87219d723235d63870 (requires
-  login; the available token lacks `job.read`), the private ML Intern conversation, and the reported cost (about $0.05).
+  login; the available token lacks `job.read`) and the reported cost (about $0.05). The ML Intern conversation
+  (share link https://huggingface.co/chat/r/a7W_0gW?leafId=8aad52c2-6e25-49c9-ad7d-7c33fef0cfc8) was read and
+  cross-checked: see `evidence/ML_INTERN_PROVENANCE.md`.
 
 ## Deviations and limitations
 

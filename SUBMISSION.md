@@ -12,6 +12,8 @@
 
 **Deviations / limitations:** Bernoulli(1/2) is read as centred Rademacher, as (A2) requires mean 0. |N(0,5)| is read as variance 5. The t(2) noise is not normalised. Seeds are fixed because the paper gives none. The comparison with the paper's box plots is qualitative. There is a single implementation. The built-in `validate --reps 3` sanity command exits 1 because its thresholds apply to single repetitions; this is documented, and aggregate checks pass.
 
+**Original run (ML Intern):** https://huggingface.co/chat/r/a7W_0gW?leafId=8aad52c2-6e25-49c9-ad7d-7c33fef0cfc8
+
 **Code and results:**
 - GitHub: https://github.com/Devyanand27/gd-erm-fig1-coverage-reproduction
 - Hugging Face: https://huggingface.co/datasets/Devya27/gd-erm-fig1-repro

@@ -75,7 +75,10 @@ Only reported (from the original ML Intern run; not checked by the audit):
 - Wall time (~8 min on 8 vCPU), compute cost (about $0.05) and a cancelled first job.
   The HF Job log (https://huggingface.co/jobs/Devya27/6b112c87219d723235d63870) requires login.
   The available token lacks `job.read`, so the log was not inspected and is not published.
-- The audit did not review the original ML Intern conversation because it is private.
+- The ML Intern conversation (public share link: https://huggingface.co/chat/r/a7W_0gW?leafId=8aad52c2-6e25-49c9-ad7d-7c33fef0cfc8)
+  was cross-checked against the repository in `evidence/ML_INTERN_PROVENANCE.md`. Commit ids, numpy version, the
+  validation history and all result numbers agree. Its 100-rep diagnostic (also cited as "120 reps") is superseded by the 1000-rep values above.
+  The cancelled first job was 6b112715219d723235d62e52; the successful run was 6b112c87219d723235d63870.
 
 ## Problems found and fixed in the audit
 
@@ -129,7 +132,7 @@ Only reported (from the original ML Intern run; not checked by the audit):
 | `results/summary.json` | Median, quartiles, min and max at t = 10..50, and QQ correlations |
 | `results/coverage_box_{squared,phuber}.png`, `results/qq_t50.png` | Original plots |
 | `results/fig1_middle_style.png` | Paper-layout coverage figure (added in the audit) |
-| `evidence/` | Audit outputs: `AUDIT.md`, `verify_published_results_output.txt`, `validate_reps3_output.txt` |
+| `evidence/` | Audit outputs: `AUDIT.md`, `ML_INTERN_PROVENANCE.md`, `verify_published_results_output.txt`, `validate_reps3_output.txt` |
 | `REPORT.md`, `RESULTS_SUMMARY.md` | Short report and one-page summary (updated in the audit) |
 | `FILES_AND_EVIDENCE.md` | File index with the verification status of each file |
 | `SUBMISSION.md` | Text for the submission form |
