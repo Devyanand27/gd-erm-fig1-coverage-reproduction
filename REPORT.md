@@ -35,7 +35,8 @@ Figure 1 (middle). Because the paper gives only plots, the comparison is qualita
 - **Independently checked:** file integrity (task files == results.npz), `summary.json` == recomputation,
   72 exact-seed repetition reruns (all bit-identical), the code against Algorithm 1 and Eqs. (3.1), (3.2) and (4.4),
   and closed-form checks for squared loss. Script: `verify_published_results.py`; output: `evidence/`.
-- **Not rerun:** the full 6000-repetition study. Each spot-checked repetition is reproduced exactly.
+- **Full independent rerun (2026-12-06):** all 6 x 1000 reps x 50 iterations were rerun from scratch (2 vCPU, 5480 s, exit 0).
+  Coverage is identical in every cell; other arrays differ by <= 1.2e-14. Evidence: `runs/full_rerun_2026-12-06/`.
 - **Not inspected:** HF Job log https://huggingface.co/jobs/Devya27/6b112c87219d723235d63870 (requires
   login; the available token lacks `job.read`) and the reported cost (about $0.05). The ML Intern conversation
   (share link https://huggingface.co/chat/r/a7W_0gW?leafId=8aad52c2-6e25-49c9-ad7d-7c33fef0cfc8) was read and
@@ -49,7 +50,8 @@ Figure 1 (middle). Because the paper gives only plots, the comparison is qualita
 4. Seeds are fixed (base 20261203), because the paper gives none.
 5. The comparison is qualitative, as the paper has box plots only.
 6. There is a single implementation; no second independent implementation was compared.
-7. The built-in `validate --reps 3` command applies its checks to individual repetitions. It prints 11 FAIL lines and
+7. The built-in `validate --reps 3` command applies its checks to a single repetition (the last one run). A single rep fails them with probability
+   0.49-0.77, and all 6 settings pass with probability 0.0019 (`evidence/validate_failure_analysis.txt`). It prints 11 FAIL lines and
    exits 1 (`evidence/validate_reps3_output.txt`), because single-repetition noise exceeds those thresholds. This is not a
    method failure: the aggregate versions of those checks over 1000 reps pass. An earlier version of this report listed
    this command as passing; that was wrong.

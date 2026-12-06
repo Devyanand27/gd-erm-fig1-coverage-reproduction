@@ -23,6 +23,10 @@ Both repositories contain the same files.
 | `evidence/AUDIT.md` | Audit log: what was checked, how, and the outcome | Added |
 | `evidence/verify_published_results_output.txt` | Output of `verify_published_results.py --reruns 12` (all pass) | Added |
 | `evidence/validate_reps3_output.txt` | Output of `gd_inference_repro.py validate --reps 3` (exit 1, single-rep checks) | Added |
+| `evidence/validate_failure_analysis.txt` | Per-rep failure rates of the validate thresholds and the aggregate bias tests | Added |
+| `analyze_validate_failure.py`, `compare_full_rerun.py` | Scripts behind the two outputs above and the full-rerun comparison | Added |
+| `runs/full_rerun_2026-12-06/` | Independent full rerun: command, log, environment, code hash, raw and merged outputs, summary, plots, comparison, verification | Added 2026-12-06 |
+| `CHECKLIST.md` | Status of every paper step | Added |
 
 ## Not included, and why
 

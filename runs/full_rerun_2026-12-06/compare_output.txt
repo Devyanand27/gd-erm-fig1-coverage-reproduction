@@ -1,0 +1,47 @@
+phuber-bern/Ehat         shape=(1000, 50) identical=False max|diff|=1.11e-15
+phuber-bern/cov          shape=(1000, 50) identical=True max|diff|=0.00e+00 differing cells=0
+phuber-bern/emp_mse      shape=(1000, 50) identical=False max|diff|=7.99e-15
+phuber-bern/mean_bias    shape=(1000, 50) identical=False max|diff|=9.51e-16
+phuber-bern/qq           shape=(1000,) identical=False max|diff|=2.44e-15
+phuber-bern/sig2         shape=(1000, 50) identical=False max|diff|=1.07e-14
+phuber-gauss/Ehat        shape=(1000, 50) identical=False max|diff|=8.88e-16
+phuber-gauss/cov         shape=(1000, 50) identical=True max|diff|=0.00e+00 differing cells=0
+phuber-gauss/emp_mse     shape=(1000, 50) identical=False max|diff|=8.88e-15
+phuber-gauss/mean_bias   shape=(1000, 50) identical=False max|diff|=8.05e-16
+phuber-gauss/qq          shape=(1000,) identical=False max|diff|=2.22e-15
+phuber-gauss/sig2        shape=(1000, 50) identical=False max|diff|=1.15e-14
+phuber-t10/Ehat          shape=(1000, 50) identical=False max|diff|=8.88e-16
+phuber-t10/cov           shape=(1000, 50) identical=True max|diff|=0.00e+00 differing cells=0
+phuber-t10/emp_mse       shape=(1000, 50) identical=False max|diff|=7.99e-15
+phuber-t10/mean_bias     shape=(1000, 50) identical=False max|diff|=8.60e-16
+phuber-t10/qq            shape=(1000,) identical=False max|diff|=1.78e-15
+phuber-t10/sig2          shape=(1000, 50) identical=False max|diff|=1.07e-14
+squared-bern/Ehat        shape=(1000, 50) identical=False max|diff|=1.11e-15
+squared-bern/cov         shape=(1000, 50) identical=True max|diff|=0.00e+00 differing cells=0
+squared-bern/emp_mse     shape=(1000, 50) identical=False max|diff|=2.66e-15
+squared-bern/mean_bias   shape=(1000, 50) identical=False max|diff|=3.05e-16
+squared-bern/qq          shape=(1000,) identical=False max|diff|=3.00e-15
+squared-bern/sig2        shape=(1000, 50) identical=False max|diff|=4.44e-15
+squared-gauss/Ehat       shape=(1000, 50) identical=False max|diff|=1.11e-15
+squared-gauss/cov        shape=(1000, 50) identical=True max|diff|=0.00e+00 differing cells=0
+squared-gauss/emp_mse    shape=(1000, 50) identical=False max|diff|=2.66e-15
+squared-gauss/mean_bias  shape=(1000, 50) identical=False max|diff|=2.50e-16
+squared-gauss/qq         shape=(1000,) identical=False max|diff|=2.66e-15
+squared-gauss/sig2       shape=(1000, 50) identical=False max|diff|=4.44e-15
+squared-t10/Ehat         shape=(1000, 50) identical=False max|diff|=1.11e-15
+squared-t10/cov          shape=(1000, 50) identical=True max|diff|=0.00e+00 differing cells=0
+squared-t10/emp_mse      shape=(1000, 50) identical=False max|diff|=1.78e-15
+squared-t10/mean_bias    shape=(1000, 50) identical=False max|diff|=2.50e-16
+squared-t10/qq           shape=(1000,) identical=False max|diff|=2.66e-15
+squared-t10/sig2         shape=(1000, 50) identical=False max|diff|=4.44e-15
+
+Rerun statistics (computed from the rerun file only):
+setting        t=10: med [q25,q75]        t=20: med [q25,q75]        t=30: med [q25,q75]        t=40: med [q25,q75]        t=50: med [q25,q75]       
+phuber-bern    0.950 [0.944,0.955]        0.950 [0.944,0.956]        0.950 [0.943,0.957]        0.951 [0.943,0.958]        0.950 [0.943,0.958]       
+phuber-gauss   0.950 [0.945,0.956]        0.950 [0.944,0.956]        0.950 [0.943,0.956]        0.950 [0.942,0.957]        0.950 [0.942,0.956]       
+phuber-t10     0.950 [0.944,0.955]        0.950 [0.944,0.956]        0.950 [0.943,0.957]        0.950 [0.943,0.957]        0.950 [0.942,0.957]       
+squared-bern   0.951 [0.945,0.957]        0.951 [0.944,0.957]        0.951 [0.944,0.958]        0.951 [0.943,0.958]        0.950 [0.943,0.958]       
+squared-gauss  0.949 [0.943,0.956]        0.949 [0.943,0.956]        0.950 [0.942,0.956]        0.950 [0.942,0.957]        0.949 [0.941,0.957]       
+squared-t10    0.950 [0.943,0.956]        0.950 [0.943,0.957]        0.950 [0.942,0.957]        0.950 [0.942,0.958]        0.950 [0.941,0.958]       
+
+FULL RERUN MATCHES PUBLISHED RESULTS

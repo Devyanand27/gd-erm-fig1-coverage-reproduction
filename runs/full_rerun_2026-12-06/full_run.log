@@ -1,0 +1,17 @@
+start 2026-12-06T14:47:40Z
+[worker] setting=squared-gauss chunk=0 reps=500 time=886.5s (1.77s/rep)
+[worker] setting=squared-t10 chunk=0 reps=500 time=948.3s (1.90s/rep)
+[worker] setting=squared-gauss chunk=1 reps=500 time=888.5s (1.78s/rep)
+[worker] setting=squared-t10 chunk=1 reps=500 time=952.2s (1.90s/rep)
+[worker] setting=squared-bern chunk=0 reps=500 time=892.3s (1.78s/rep)
+[worker] setting=phuber-gauss chunk=0 reps=500 time=904.6s (1.81s/rep)
+[worker] setting=squared-bern chunk=1 reps=500 time=938.3s (1.88s/rep)
+[worker] setting=phuber-gauss chunk=1 reps=500 time=941.5s (1.88s/rep)
+[worker] setting=phuber-t10 chunk=0 reps=500 time=933.7s (1.87s/rep)
+[worker] setting=phuber-bern chunk=0 reps=500 time=854.5s (1.71s/rep)
+[worker] setting=phuber-bern chunk=1 reps=500 time=875.1s (1.75s/rep)
+[worker] setting=phuber-t10 chunk=1 reps=500 time=940.9s (1.88s/rep)
+[main] all tasks done in 5480s
+[main] wrote results_full_rerun/results.npz
+exit=0
+end 2026-12-06T16:19:01Z

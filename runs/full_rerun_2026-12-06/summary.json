@@ -1,0 +1,284 @@
+{
+  "rows": [
+    {
+      "setting": "phuber-bern",
+      "t": 10,
+      "median": 0.95,
+      "q25": 0.944,
+      "q75": 0.955,
+      "min": 0.92,
+      "max": 0.972
+    },
+    {
+      "setting": "phuber-bern",
+      "t": 20,
+      "median": 0.95,
+      "q25": 0.944,
+      "q75": 0.956,
+      "min": 0.913,
+      "max": 0.977
+    },
+    {
+      "setting": "phuber-bern",
+      "t": 30,
+      "median": 0.95,
+      "q25": 0.943,
+      "q75": 0.957,
+      "min": 0.913,
+      "max": 0.978
+    },
+    {
+      "setting": "phuber-bern",
+      "t": 40,
+      "median": 0.951,
+      "q25": 0.943,
+      "q75": 0.958,
+      "min": 0.912,
+      "max": 0.976
+    },
+    {
+      "setting": "phuber-bern",
+      "t": 50,
+      "median": 0.95,
+      "q25": 0.943,
+      "q75": 0.958,
+      "min": 0.908,
+      "max": 0.976
+    },
+    {
+      "setting": "phuber-gauss",
+      "t": 10,
+      "median": 0.95,
+      "q25": 0.945,
+      "q75": 0.956,
+      "min": 0.919,
+      "max": 0.974
+    },
+    {
+      "setting": "phuber-gauss",
+      "t": 20,
+      "median": 0.95,
+      "q25": 0.944,
+      "q75": 0.956,
+      "min": 0.915,
+      "max": 0.972
+    },
+    {
+      "setting": "phuber-gauss",
+      "t": 30,
+      "median": 0.95,
+      "q25": 0.943,
+      "q75": 0.956,
+      "min": 0.916,
+      "max": 0.979
+    },
+    {
+      "setting": "phuber-gauss",
+      "t": 40,
+      "median": 0.95,
+      "q25": 0.942,
+      "q75": 0.957,
+      "min": 0.914,
+      "max": 0.98
+    },
+    {
+      "setting": "phuber-gauss",
+      "t": 50,
+      "median": 0.95,
+      "q25": 0.942,
+      "q75": 0.956,
+      "min": 0.91,
+      "max": 0.981
+    },
+    {
+      "setting": "phuber-t10",
+      "t": 10,
+      "median": 0.95,
+      "q25": 0.944,
+      "q75": 0.955,
+      "min": 0.92,
+      "max": 0.972
+    },
+    {
+      "setting": "phuber-t10",
+      "t": 20,
+      "median": 0.95,
+      "q25": 0.944,
+      "q75": 0.956,
+      "min": 0.915,
+      "max": 0.974
+    },
+    {
+      "setting": "phuber-t10",
+      "t": 30,
+      "median": 0.95,
+      "q25": 0.943,
+      "q75": 0.957,
+      "min": 0.908,
+      "max": 0.976
+    },
+    {
+      "setting": "phuber-t10",
+      "t": 40,
+      "median": 0.95,
+      "q25": 0.943,
+      "q75": 0.957,
+      "min": 0.906,
+      "max": 0.976
+    },
+    {
+      "setting": "phuber-t10",
+      "t": 50,
+      "median": 0.95,
+      "q25": 0.942,
+      "q75": 0.957,
+      "min": 0.91,
+      "max": 0.976
+    },
+    {
+      "setting": "squared-bern",
+      "t": 10,
+      "median": 0.951,
+      "q25": 0.945,
+      "q75": 0.957,
+      "min": 0.913,
+      "max": 0.977
+    },
+    {
+      "setting": "squared-bern",
+      "t": 20,
+      "median": 0.951,
+      "q25": 0.944,
+      "q75": 0.957,
+      "min": 0.909,
+      "max": 0.975
+    },
+    {
+      "setting": "squared-bern",
+      "t": 30,
+      "median": 0.951,
+      "q25": 0.944,
+      "q75": 0.958,
+      "min": 0.912,
+      "max": 0.978
+    },
+    {
+      "setting": "squared-bern",
+      "t": 40,
+      "median": 0.951,
+      "q25": 0.943,
+      "q75": 0.958,
+      "min": 0.906,
+      "max": 0.976
+    },
+    {
+      "setting": "squared-bern",
+      "t": 50,
+      "median": 0.95,
+      "q25": 0.943,
+      "q75": 0.9582499999999999,
+      "min": 0.903,
+      "max": 0.977
+    },
+    {
+      "setting": "squared-gauss",
+      "t": 10,
+      "median": 0.949,
+      "q25": 0.943,
+      "q75": 0.956,
+      "min": 0.905,
+      "max": 0.977
+    },
+    {
+      "setting": "squared-gauss",
+      "t": 20,
+      "median": 0.949,
+      "q25": 0.943,
+      "q75": 0.956,
+      "min": 0.908,
+      "max": 0.977
+    },
+    {
+      "setting": "squared-gauss",
+      "t": 30,
+      "median": 0.95,
+      "q25": 0.942,
+      "q75": 0.956,
+      "min": 0.898,
+      "max": 0.981
+    },
+    {
+      "setting": "squared-gauss",
+      "t": 40,
+      "median": 0.95,
+      "q25": 0.942,
+      "q75": 0.957,
+      "min": 0.903,
+      "max": 0.98
+    },
+    {
+      "setting": "squared-gauss",
+      "t": 50,
+      "median": 0.949,
+      "q25": 0.941,
+      "q75": 0.957,
+      "min": 0.905,
+      "max": 0.979
+    },
+    {
+      "setting": "squared-t10",
+      "t": 10,
+      "median": 0.95,
+      "q25": 0.943,
+      "q75": 0.956,
+      "min": 0.919,
+      "max": 0.976
+    },
+    {
+      "setting": "squared-t10",
+      "t": 20,
+      "median": 0.95,
+      "q25": 0.943,
+      "q75": 0.957,
+      "min": 0.916,
+      "max": 0.977
+    },
+    {
+      "setting": "squared-t10",
+      "t": 30,
+      "median": 0.95,
+      "q25": 0.942,
+      "q75": 0.957,
+      "min": 0.91,
+      "max": 0.977
+    },
+    {
+      "setting": "squared-t10",
+      "t": 40,
+      "median": 0.95,
+      "q25": 0.942,
+      "q75": 0.958,
+      "min": 0.907,
+      "max": 0.977
+    },
+    {
+      "setting": "squared-t10",
+      "t": 50,
+      "median": 0.95,
+      "q25": 0.941,
+      "q75": 0.958,
+      "min": 0.906,
+      "max": 0.981
+    }
+  ],
+  "outliers": [],
+  "severe": [],
+  "qq_corr": {
+    "phuber-bern": 0.9994871332077829,
+    "phuber-gauss": 0.9992449350161468,
+    "phuber-t10": 0.9992030331598891,
+    "squared-bern": 0.9995562589097867,
+    "squared-gauss": 0.9980769378508795,
+    "squared-t10": 0.999269512128277
+  }
+}

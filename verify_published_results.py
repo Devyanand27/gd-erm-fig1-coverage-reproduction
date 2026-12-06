@@ -2,7 +2,7 @@
 """Audit the published results without rerunning the Monte-Carlo study.
 
 Checks (all read the files in results/ and need only numpy):
-  C1  results.npz equals the concatenation of the 48 per-worker task_<setting>_<chunk>.npz files.
+  C1  results.npz equals the concatenation of the per-worker (48 for --jobs 8) task_<setting>_<chunk>.npz files.
   C2  summary.json (medians/quartiles/min/max at t = 10..50) equals values recomputed from results.npz.
   C3  B = 1000 reps x 50 iterations for each of the 6 settings.
   C4  Coverage claim: median per-rep coverage at t = 10,20,30,40,50 lies in [0.93, 0.97]
@@ -45,7 +45,8 @@ def main():
     keys = ["cov", "sig2", "emp_mse", "mean_bias", "Ehat", "qq"]
     same = True
     for si, s in enumerate(SETTINGS):
-        parts = [np.load(os.path.join(a.results, f"task_{si}_{w}.npz")) for w in range(8)]
+        nw = len([f for f in os.listdir(a.results) if f.startswith(f"task_{si}_") and f.endswith(".npz")])
+        parts = [np.load(os.path.join(a.results, f"task_{si}_{w}.npz")) for w in range(nw)]
         for k in keys:
             same &= np.array_equal(np.concatenate([p[k] for p in parts]), z[f"{s}/{k}"])
     check("C1 results.npz == concat(task_*.npz)", same)
